@@ -1,0 +1,8 @@
+ok - bootstrap archives an old orphan status log and reports interleaved duplicates
+ok - bootstrap applies provider-specific CLI and host-scoped auth policy
+ok - bootstrap uses the effective SSH destination for provider and auth boundaries
+ok - bootstrap honors repository core.sshCommand for forge classification
+ok - SSH provider classification enforces the supported port boundary
+fatal: not a git repository (or any of the parent directories): .git
+fatal: not a git repository (or any of the parent directories): .git
+ok - bootstrap keeps origin-only local semantics and owns forge remediation

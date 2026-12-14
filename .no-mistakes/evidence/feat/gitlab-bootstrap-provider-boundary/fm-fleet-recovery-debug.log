@@ -1,0 +1,2 @@
+fatal: cannot change to 'reset': No such file or directory
+not ok - recovery command did not land on the interrupted target
